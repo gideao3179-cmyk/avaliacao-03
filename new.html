@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - NexusGear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">NexusGear</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produto.html">Produtos</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="new.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="caixa-form">
+      <h1>Novo Usuário</h1>
+      <form action="login.html">
+        <div class="grupo">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Informe o seu nome" required>
+        </div>
+
+        <div class="grupo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="Informe o seu e-mail" required>
+        </div>
+
+        <div class="grupo">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="Crie uma senha" required>
+        </div>
+
+        <div class="grupo">
+          <label for="tipo">Perfil</label>
+          <select id="tipo">
+            <option value="cliente">Cliente</option>
+            <option value="visitante">Visitante</option>
+          </select>
+        </div>
+
+        <div class="grupo">
+          <label>Interesse principal</label>
+          <div class="radios">
+            <label><input type="radio" name="interesse" checked> PC Gamer</label>
+            <label><input type="radio" name="interesse"> Console</label>
+            <label><input type="radio" name="interesse"> Ambos</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn">Criar conta</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>NexusGear - Loja de Hardware e Periféricos</p>
+    <p>&copy; 2026 NexusGear. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
